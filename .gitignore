@@ -1,0 +1,11 @@
+# Ignore the virtual environment folder
+venv/
+
+# Ignore Python's temporary cache folders
+__pycache__/
+
+# Ignore the generated blueprint data file
+gesture_data.json
+
+# Ignore VS Code's settings folder
+.vscode/
